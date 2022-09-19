@@ -47,7 +47,7 @@ export default function svgSprites(options: Options = {}) {
   return {
     name: 'rollup-plugin-svg-sprites',
     enforce: 'pre' as const,
-    resolveId(source: string, importer: string) {
+    resolveId(source: string, importer?: string) {
       if (source == 'svg-sprites-virtual-module') {
         return source
       }

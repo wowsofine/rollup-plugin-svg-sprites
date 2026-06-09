@@ -5,6 +5,10 @@
   "types": "./lib/index.d.ts",
   "main": "./lib/index.js",
   "module": "./lib/index.mjs",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/godxiaoji/rollup-plugin-svg-sprites.git"
+  },
   "scripts": {
     "build": "rollup -c",
     "test": "rollup -c ./example/rollup.config.js"
